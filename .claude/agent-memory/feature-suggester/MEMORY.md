@@ -1,0 +1,2 @@
+- [Project architecture](project_architecture.md) — zero-build/no-ES-modules constraints, data model shape, file boundaries
+- [Features implemented](features_implemented.md) — checklist of what exists vs. open territory, re-verify before relying on it

@@ -1,0 +1,1 @@
+- [Architecture Snapshot](architecture_snapshot.md) — verified file-by-file structure, data model, render/event patterns, and minor undocumented details (genId scheme, duplicate-bucket guard, unused DateUtils.formatAge, 60s re-render interval)
